@@ -17,13 +17,14 @@ Preview: https://deleg15.github.io/ginspicon-website/
 - 404.html — Not-found page
 
 ## Business email
-The live address is ginspicon@gmail.com. The planned address is info@ginspicon.com (Zoho, being set up).
-When it is ready, change BUSINESS_EMAIL in assets/js/config.js (one line). Then update the static
-fallbacks: the contact form action in contact.html and the JSON-LD email fields.
+The live business address is info@ginspicon.com (Zoho).
+To change it, update BUSINESS_EMAIL in assets/js/config.js and the static fallbacks:
+footer and contact page links, meta descriptions, the contact form action in contact.html,
+the fallback in assets/js/main.js and the JSON-LD email fields.
 
 ## Contact form
 The form posts to FormSubmit (https://formsubmit.co) and falls back to a mailto link if that fails.
-FormSubmit sends a one-time activation email to the receiving inbox on the first submission.
+FormSubmit sends a one-time activation email to info@ginspicon.com on the first submission.
 
 ## Testimonials
 assets/js/testimonials.js holds window.GINSPICON_TESTIMONIALS. The section stays hidden while the array is empty.

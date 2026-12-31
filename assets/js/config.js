@@ -2,16 +2,14 @@
  * Ginspicon site configuration
  * ------------------------------------------------------------------
  * BUSINESS EMAIL
- *   Live today:            ginspicon@gmail.com
- *   Planned (Zoho setup):  info@ginspicon.com
+ *   Live (Zoho): info@ginspicon.com
  *
- * TODO: When the Zoho inbox for info@ginspicon.com is live, change
- * BUSINESS_EMAIL below to "info@ginspicon.com". That one line updates
- * every email link and the contact-form delivery address on the site.
- * Also update the static fallbacks afterwards: the form "action" in
- * contact.html and the JSON-LD "email" fields (search for gmail).
+ * Changing BUSINESS_EMAIL updates every email link and the contact-form
+ * delivery address on the site. Also update the static fallbacks:
+ * footer and contact page links, meta descriptions, the form "action"
+ * in contact.html, the fallback in main.js and the JSON-LD "email" fields.
  * ------------------------------------------------------------------
  */
 window.GINSPICON_CONFIG = {
-  BUSINESS_EMAIL: "ginspicon@gmail.com",
+  BUSINESS_EMAIL: "info@ginspicon.com",
 };

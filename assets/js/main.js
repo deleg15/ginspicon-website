@@ -2,7 +2,7 @@
   "use strict";
 
   const cfg = window.GINSPICON_CONFIG || {};
-  const BUSINESS_EMAIL = cfg.BUSINESS_EMAIL || "ginspicon@gmail.com";
+  const BUSINESS_EMAIL = cfg.BUSINESS_EMAIL || "info@ginspicon.com";
 
   // Apply configured business email to links and the contact form
   document.querySelectorAll("[data-email-link]").forEach((a) => {
