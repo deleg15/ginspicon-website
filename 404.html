@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <script>
     /* 404 pages are served for any missing URL, so resolve assets from the site root. */
     (function () {
@@ -36,9 +37,8 @@
   <meta name="twitter:description" content="The page you are looking for could not be found. Return to the Ginspicon Communications Limited homepage.">
   <meta name="twitter:image" content="https://www.ginspicon.com/assets/img/og-image.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <link rel="stylesheet" href="assets/css/styles.css">
 
@@ -50,15 +50,22 @@
     "LocalBusiness",
     "ProfessionalService"
   ],
+  "@id": "https://www.ginspicon.com/#organization",
   "name": "Ginspicon Communications Limited",
-  "alternateName": "Ginspicon Communication Limited",
+  "alternateName": [
+    "Ginspicon Communication Limited",
+    "Ginspicon"
+  ],
   "url": "https://www.ginspicon.com/",
-  "logo": "https://www.ginspicon.com/assets/img/logo.png",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.ginspicon.com/assets/img/logo.png"
+  },
   "image": "https://www.ginspicon.com/assets/img/og-image.png",
   "slogan": "Building Brands. Powering Trust.",
   "description": "Ginspicon Communications Limited is a Lagos-based digital communications and social media agency helping businesses leverage social media for growth, visibility, and profitability.",
   "foundingDate": "2019",
-  "email": "mailto:info@ginspicon.com",
+  "email": "info@ginspicon.com",
   "telephone": "+234-812-081-4567",
   "address": {
     "@type": "PostalAddress",
@@ -74,7 +81,25 @@
     {
       "@type": "Country",
       "name": "Nigeria"
+    },
+    {
+      "@type": "Continent",
+      "name": "Africa"
+    },
+    {
+      "@type": "Place",
+      "name": "Worldwide"
     }
+  ],
+  "knowsAbout": [
+    "Digital communications",
+    "Social media management",
+    "Content creation",
+    "Digital marketing campaigns",
+    "Social media advertising",
+    "Branding",
+    "Brand strategy",
+    "Analytics and reporting"
   ],
   "sameAs": [
     "https://www.linkedin.com/company/ginspicon-communication-limited/",
@@ -85,8 +110,14 @@
     "telephone": "+234-812-081-4567",
     "email": "info@ginspicon.com",
     "contactType": "customer service",
-    "areaServed": "NG",
-    "availableLanguage": "English"
+    "areaServed": [
+      "NG",
+      "Africa",
+      "Worldwide"
+    ],
+    "availableLanguage": [
+      "English"
+    ]
   }
 }
   </script>
